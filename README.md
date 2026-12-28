@@ -44,6 +44,7 @@ Last reviewed: **July 2026**
 - [English short-drama catalog](https://xindongduanju.com/en)
 - [English genre and trope guides](https://xindongduanju.com/en/topics)
 - [Guide to watching Chinese short dramas](https://xindongduanju.com/guides/watch-chinese-short-drama)
+- [Shortools](https://shortools.com/) — English-language comparisons of short-drama apps including ReelShort, DramaBox and ShortMax, with store price examples and platform notes.
 - [Chinese genre and trope directory](https://xindongduanju.com/topics)
 
 ---
